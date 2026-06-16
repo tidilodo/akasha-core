@@ -1,0 +1,17 @@
+{
+  "name": "akasha-core",
+  "version": "1.0.0",
+  "description": "Cérebro central do ecossistema Akasha — BD, IA agnóstica, backups",
+  "scripts": {
+    "backup": "node scripts/backup-dynamodb.js",
+    "backup:dry": "SUPABASE_CORE_URL= node scripts/backup-dynamodb.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.0.0",
+    "@aws-sdk/client-dynamodb": "^3.0.0",
+    "@aws-sdk/util-dynamodb": "^3.996.5",
+    "@supabase/supabase-js": "^2.0.0",
+    "axios": "^1.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
