@@ -4,6 +4,8 @@
   "description": "Cérebro central do ecossistema Akasha — BD, IA agnóstica, backups",
   "scripts": {
     "backup": "node scripts/backup-dynamodb.js",
+    "backup:supabase": "node scripts/backup-supabase.js",
+    "backup:all": "node scripts/backup-dynamodb.js && node scripts/backup-supabase.js",
     "backup:dry": "SUPABASE_CORE_URL= node scripts/backup-dynamodb.js"
   },
   "dependencies": {
